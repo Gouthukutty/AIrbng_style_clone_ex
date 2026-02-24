@@ -1,0 +1,76 @@
+/* ============================================================
+   propertygrid.css — Responsive property listing grid
+   ============================================================ */
+
+.main {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 28px 24px 72px;
+}
+
+/* ── Grid — auto-fill with 280px minimum columns ────────── */
+.property-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+/* ── Empty state ────────────────────────── */
+.empty-state {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 80px 24px;
+  text-align: center;
+  color: #717171;
+}
+
+.empty-icon {
+  font-size: 52px;
+  line-height: 1;
+}
+
+.empty-state h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #222;
+}
+
+.empty-state p {
+  font-size: 15px;
+  max-width: 280px;
+  line-height: 1.5;
+}
+
+/* ── Tablet (≤ 900px): 2 columns ────────────────────── */
+@media (max-width: 900px) {
+  .property-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+/* ── Mobile (≤ 600px): 1 column ────────────────────── */
+@media (max-width: 600px) {
+  .main {
+    padding: 16px 16px 56px;
+  }
+
+  .property-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+/* ── Extra-small (≤ 380px): tighten padding ─────────── */
+@media (max-width: 380px) {
+  .main {
+    padding: 12px 12px 48px;
+  }
+
+  .property-grid {
+    gap: 16px;
+  }
+}

@@ -1,0 +1,128 @@
+/* ============================================================
+   propertycard.css — Airbnb-style listing card
+   ============================================================ */
+
+.card {
+  cursor: pointer;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.12);
+}
+
+.card:active {
+  transform: translateY(-1px);
+}
+
+/* ── Image wrapper ──────────────────────────────────── */
+.card-image-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f0f0f0;
+}
+
+/* ── Superhost badge ──────────────────────────────────── */
+.superhost-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #fff;
+  color: #222;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 5px;
+  pointer-events: none;
+  z-index: 2;
+  letter-spacing: 0.1px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+}
+
+/* ── Heart / wishlist button ──────────────────────────────────── */
+.heart-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.22);
+  border: none;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 2;
+  transition: background 0.15s, transform 0.15s;
+  /* larger tap target on touch */
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.heart-btn:hover {
+  background: rgba(0, 0, 0, 0.38);
+  transform: scale(1.1);
+}
+
+.heart-btn:active {
+  transform: scale(0.95);
+}
+
+/* ── Card body ──────────────────────────────────── */
+.card-body {
+  padding: 10px 2px 4px;
+}
+
+.card-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.card-location {
+  font-size: 14px;
+  font-weight: 600;
+  color: #222;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+  min-width: 0;
+}
+
+.card-rating {
+  font-size: 13px;
+  font-weight: 500;
+  color: #222;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.card-type {
+  font-size: 13px;
+  color: #717171;
+  margin-top: 2px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.card-price {
+  font-size: 14px;
+  color: #222;
+  margin-top: 5px;
+}
+
+.card-price strong {
+  font-weight: 700;
+}

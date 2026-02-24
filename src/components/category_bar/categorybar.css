@@ -1,0 +1,109 @@
+/* ============================================================
+   categorybar.css — Horizontally-scrollable filter tabs
+   ============================================================ */
+
+.category-bar {
+  position: sticky;
+  top: var(--header-h, 80px);
+  z-index: 100;
+  background: #fff;
+  border-bottom: 1px solid #ebebeb;
+}
+
+.category-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  gap: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.category-inner::-webkit-scrollbar {
+  display: none;
+}
+
+.category-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 14px 20px;
+  border: none;
+  background: none;
+  border-bottom: 2px solid transparent;
+  color: #717171;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: color 0.15s, border-color 0.15s;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.category-item:hover {
+  color: #222;
+  border-bottom-color: #b0b0b0;
+}
+
+.category-item:active {
+  transform: scale(0.96);
+}
+
+.category-item.active {
+  color: #222;
+  border-bottom-color: #222;
+  font-weight: 600;
+}
+
+.category-emoji {
+  font-size: 22px;
+  line-height: 1;
+}
+
+.category-label {
+  letter-spacing: 0.1px;
+}
+
+/* ── Tablet ────────────────────────────── */
+@media (max-width: 768px) {
+  .category-bar {
+    top: var(--header-h, 64px);
+  }
+
+  .category-inner {
+    padding: 0 16px;
+  }
+
+  .category-item {
+    padding: 12px 14px;
+  }
+}
+
+/* ── Mobile ────────────────────────────── */
+@media (max-width: 480px) {
+  .category-bar {
+    top: var(--header-h, 56px);
+  }
+
+  .category-inner {
+    padding: 0 8px;
+  }
+
+  .category-item {
+    padding: 10px 10px;
+    gap: 4px;
+  }
+
+  .category-emoji {
+    font-size: 20px;
+  }
+
+  .category-label {
+    font-size: 11px;
+  }
+}

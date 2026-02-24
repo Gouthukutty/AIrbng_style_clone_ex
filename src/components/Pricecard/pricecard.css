@@ -1,0 +1,132 @@
+/* ============================================================
+   pricecard.css — Sticky booking card in modal
+   ============================================================ */
+
+.price-card {
+  border: 1px solid #dddddd;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.10);
+  background: #fff;
+}
+
+/* ── Price header ──────────────────────────────────────── */
+.price-card-header {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.amount {
+  font-size: 22px;
+  font-weight: 700;
+  color: #222;
+}
+
+.per {
+  font-size: 15px;
+  color: #222;
+}
+
+.price-card-rating {
+  font-size: 13px;
+  color: #222;
+  margin-bottom: 18px;
+}
+
+/* ── Date + guests grid ──────────────────────────────────── */
+.date-inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid #b0b0b0;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.date-box,
+.guests-box {
+  padding: 10px 14px;
+}
+
+.date-box:first-child {
+  border-right: 1px solid #b0b0b0;
+}
+
+.guests-box {
+  grid-column: 1 / -1;
+  border-top: 1px solid #b0b0b0;
+}
+
+.date-box label,
+.guests-box label {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  color: #222;
+  margin-bottom: 3px;
+}
+
+.date-box span,
+.guests-box span {
+  font-size: 13px;
+  color: #717171;
+}
+
+/* ── Reserve button ──────────────────────────────────────── */
+.reserve-btn {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #FF385C 0%, #d4004c 100%);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  letter-spacing: 0.2px;
+  transition: opacity 0.18s, transform 0.15s;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.reserve-btn:hover {
+  opacity: 0.92;
+}
+
+.reserve-btn:active {
+  transform: scale(0.99);
+}
+
+.no-charge {
+  text-align: center;
+  font-size: 12px;
+  color: #717171;
+  margin: 8px 0 18px;
+}
+
+/* ── Price breakdown ──────────────────────────────────────── */
+.price-breakdown {
+  margin-top: 4px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  color: #333;
+  padding: 6px 0;
+}
+
+.row.total {
+  font-weight: 700;
+  font-size: 15px;
+  color: #222;
+  padding-top: 14px;
+  border-top: 1px solid #ebebeb;
+  margin-top: 8px;
+}

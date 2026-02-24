@@ -1,0 +1,17 @@
+/* ===================================================
+   App.css — global design tokens + app shell
+   =================================================== */
+
+/* ── Global resets (supplementary) ─────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* ── App shell ─────────────────────────────────────────────── */
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
